@@ -116,15 +116,7 @@ export default function AboutUsPage() {
 
       <div className="bg-white text-slate-700 min-h-screen py-10 sm:py-14 px-4 sm:px-6 lg:px-8">
         <article className="max-w-4xl mx-auto bg-white border border-slate-200/90 rounded-2xl shadow-sm p-6 sm:p-10 lg:p-12 space-y-8 text-[15px] sm:text-base leading-7">
-          {/* Unified Document Header */}
-          <header className="border-b border-slate-200 pb-7">
-            <nav aria-label="Breadcrumb" className="text-xs sm:text-sm text-slate-500 mb-4">
-              <Link href="/" className="hover:text-slate-900 transition-colors">
-                Home
-              </Link>
-              <span className="mx-2 text-slate-400">/</span>
-              <span className="text-slate-800 font-medium">About Us</span>
-            </nav>
+         
 
             <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200/80 mb-3">
               About BitumenCalcPro
@@ -138,22 +130,7 @@ export default function AboutUsPage() {
               accessible anywhere without spreadsheets or paywalls.
             </p>
 
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-500">
-              <span>
-                <strong className="text-slate-700 font-semibold">Founder:</strong> Nabeel Awan
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Location:</strong> Islamabad,
-                Pakistan
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Access:</strong> 100% Free &amp;
-                No Sign-Up
-              </span>
-            </div>
-          </header>
+        
 
           {/* Overview Callout */}
           <div className="bg-teal-50/50 border border-teal-200/70 rounded-xl p-5">
