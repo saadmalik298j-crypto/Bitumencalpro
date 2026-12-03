@@ -70,35 +70,33 @@ export default function ContactForm() {
   }
 
   return (
-    <div className="space-y-10">
-      {/* Simple Contact Form */}
-      <section className="border border-slate-200 rounded-lg p-6 sm:p-8 bg-white">
+    <>
+      {/* Message Form Section */}
+      <section className="pt-6 border-t border-slate-100">
         {submittedEmail ? (
-          <div className="py-6">
+          <div className="bg-emerald-50/70 border border-emerald-200 rounded-xl p-6">
             <h2 className="text-xl font-bold text-slate-900 mb-2">Message Sent</h2>
-            <p className="text-slate-700 text-sm leading-relaxed mb-4">
+            <p className="text-slate-700 text-sm sm:text-[15px] leading-relaxed mb-4">
               Thank you for writing in. We will reply to{" "}
               <strong className="text-slate-900">{submittedEmail}</strong> within 1–2 business days.
             </p>
             <button
               type="button"
               onClick={() => setSubmittedEmail(null)}
-              className="text-teal-700 hover:text-teal-800 font-medium text-sm underline underline-offset-2"
+              className="text-teal-700 hover:text-teal-800 font-semibold text-sm underline underline-offset-2"
             >
               Send another message
             </button>
           </div>
         ) : (
           <>
-            <h2 className="text-xl font-bold text-slate-900 pb-2 border-b border-slate-100 mb-5">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4">
               Send Us a Message
             </h2>
 
             {/* Topic Selector */}
             <div className="mb-5">
-              <p className="block text-sm font-semibold text-slate-700 mb-2.5">
-                Topic
-              </p>
+              <p className="block text-sm font-semibold text-slate-800 mb-2.5">Topic</p>
               <div className="flex flex-wrap gap-2">
                 {reasons.map((r) => (
                   <button
@@ -106,10 +104,10 @@ export default function ContactForm() {
                     type="button"
                     id={`reason-${r.value}`}
                     onClick={() => setSelected(r.value)}
-                    className={`px-3.5 py-1.5 rounded-md border text-sm font-medium transition-colors ${
+                    className={`px-3.5 py-1.5 rounded-lg border text-sm font-medium transition-colors ${
                       selected === r.value
-                        ? "bg-teal-700 border-teal-700 text-white"
-                        : "bg-slate-50 border-slate-300 text-slate-700 hover:border-teal-600 hover:text-teal-800"
+                        ? "bg-teal-700 border-teal-700 text-white shadow-xs"
+                        : "bg-slate-50 border-slate-200 text-slate-700 hover:border-teal-600 hover:text-teal-800"
                     }`}
                   >
                     {r.label}
@@ -123,7 +121,7 @@ export default function ContactForm() {
                 <div>
                   <label
                     htmlFor="contact-name"
-                    className="block text-sm font-semibold text-slate-700 mb-1.5"
+                    className="block text-sm font-semibold text-slate-800 mb-1.5"
                   >
                     Your Name <span className="text-red-600">*</span>
                   </label>
@@ -135,13 +133,13 @@ export default function ContactForm() {
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
                     placeholder="Your name"
-                    className="w-full px-3.5 py-2.5 rounded-md border border-slate-300 bg-white text-slate-900 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-slate-900 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600/30 focus:border-teal-600 transition-colors"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor="contact-email"
-                    className="block text-sm font-semibold text-slate-700 mb-1.5"
+                    className="block text-sm font-semibold text-slate-800 mb-1.5"
                   >
                     Email Address <span className="text-red-600">*</span>
                   </label>
@@ -153,7 +151,7 @@ export default function ContactForm() {
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
                     placeholder="you@example.com"
-                    className="w-full px-3.5 py-2.5 rounded-md border border-slate-300 bg-white text-slate-900 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-slate-900 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600/30 focus:border-teal-600 transition-colors"
                   />
                 </div>
               </div>
@@ -161,7 +159,7 @@ export default function ContactForm() {
               <div>
                 <label
                   htmlFor="contact-message"
-                  className="block text-sm font-semibold text-slate-700 mb-1.5"
+                  className="block text-sm font-semibold text-slate-800 mb-1.5"
                 >
                   Message <span className="text-red-600">*</span>
                 </label>
@@ -173,12 +171,12 @@ export default function ContactForm() {
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   placeholder="Write your question, bug report, or feedback here..."
-                  className="w-full px-3.5 py-2.5 rounded-md border border-slate-300 bg-white text-slate-900 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600 resize-y"
+                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-slate-900 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600/30 focus:border-teal-600 transition-colors resize-y"
                 />
               </div>
 
               {error && (
-                <div className="bg-red-50 text-red-700 text-sm p-3 rounded-md border border-red-200">
+                <div className="bg-red-50 text-red-700 text-sm p-3 rounded-lg border border-red-200">
                   {error}
                 </div>
               )}
@@ -198,7 +196,7 @@ export default function ContactForm() {
                 id="contact-submit"
                 type="submit"
                 disabled={isSubmitting}
-                className="inline-flex items-center justify-center bg-teal-700 hover:bg-teal-800 disabled:opacity-60 text-white px-6 py-2.5 rounded-md font-semibold text-sm transition-colors"
+                className="inline-flex items-center justify-center bg-teal-700 hover:bg-teal-800 disabled:opacity-60 text-white px-6 py-2.5 rounded-lg font-semibold text-sm transition-colors shadow-xs"
               >
                 {isSubmitting ? "Sending..." : "Send Message"}
               </button>
@@ -207,27 +205,28 @@ export default function ContactForm() {
         )}
       </section>
 
-      {/* Simple FAQs */}
-      <section>
-        <h2 className="text-xl font-bold text-slate-900 pb-2 border-b border-slate-100 mb-4">
-          Common Questions
-        </h2>
-        <div className="divide-y divide-slate-200 border border-slate-200 rounded-lg">
+      {/* Common Questions Section */}
+      <section className="pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4">Common Questions</h2>
+        <div className="divide-y divide-slate-200 border border-slate-200 rounded-xl overflow-hidden">
           {faqs.map((faq, idx) => (
             <div key={idx}>
               <button
                 id={`faq-${idx}`}
                 type="button"
+                aria-expanded={openFaq === idx}
                 onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
-                className="w-full flex items-center justify-between px-4 py-3.5 text-left hover:bg-slate-50 transition-colors"
+                className="w-full flex items-center justify-between px-4 sm:px-5 py-3.5 text-left hover:bg-slate-50 transition-colors"
               >
-                <span className="font-semibold text-slate-900 text-sm pr-4">{faq.q}</span>
-                <span className="text-teal-700 text-base font-bold shrink-0">
+                <span className="font-semibold text-slate-900 text-sm sm:text-[15px] pr-4">
+                  {faq.q}
+                </span>
+                <span className="text-teal-700 text-lg font-bold shrink-0">
                   {openFaq === idx ? "−" : "+"}
                 </span>
               </button>
               {openFaq === idx && (
-                <div className="px-4 pb-4 text-slate-700 text-sm leading-relaxed">
+                <div className="px-4 sm:px-5 pb-4 text-slate-700 text-sm leading-relaxed bg-slate-50/50">
                   {faq.a}
                 </div>
               )}
@@ -235,6 +234,6 @@ export default function ContactForm() {
           ))}
         </div>
       </section>
-    </div>
+    </>
   );
 }

@@ -73,21 +73,12 @@ export default function DmcaPage() {
               notices under the Digital Millennium Copyright Act (DMCA).
             </p>
 
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-500">
-              <span>
-                <strong className="text-slate-700 font-semibold">Effective:</strong> December 3, 2026
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Designated Agent:</strong> Nabeel
-                Awan
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Location:</strong> Islamabad,
-                Pakistan
-              </span>
-            </div>
+            <p className="text-sm text-slate-500">
+              Last updated:{" "}
+              <time dateTime="2026-12-03" className="font-medium text-slate-700">
+                December 3, 2026
+              </time>
+            </p>
           </header>
 
           <section>
@@ -177,14 +168,8 @@ export default function DmcaPage() {
             </h2>
             <p className="mb-3">
               If you believe material was removed or disabled due to mistake or misidentification
-              under 17 U.S.C. § 512(g), you may send a written counter-notice to{" "}
-              <a
-                href="mailto:contact@bitumencalcpro.com"
-                className="text-teal-700 hover:text-teal-800 underline underline-offset-2 font-medium"
-              >
-                contact@bitumencalcpro.com
-              </a>{" "}
-              including:
+              under 17 U.S.C. § 512(g), you may send a written counter-notice to our designated
+              contact email above including:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>Your physical or electronic signature.</li>

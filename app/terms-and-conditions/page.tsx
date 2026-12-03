@@ -73,21 +73,12 @@ export default function TermsPage() {
               calculators, tables, and technical guides.
             </p>
 
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-500">
-              <span>
-                <strong className="text-slate-700 font-semibold">Effective:</strong> December 3, 2026
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Operator:</strong> Nabeel Awan
-                (BitumenCalcPro)
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Location:</strong> Islamabad,
-                Pakistan
-              </span>
-            </div>
+            <p className="text-sm text-slate-500">
+              Last updated:{" "}
+              <time dateTime="2026-12-03" className="font-medium text-slate-700">
+                December 3, 2026
+              </time>
+            </p>
           </header>
 
           <section>
