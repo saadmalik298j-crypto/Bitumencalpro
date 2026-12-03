@@ -141,18 +141,7 @@ export default function DrivewayCostPage() {
         <div className="absolute -bottom-32 -right-32 w-[500px] h-[500px] rounded-full bg-orange-500/20 blur-[120px] pointer-events-none" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-white/50 text-sm mb-6">
-            <Link href="/" className="hover:text-white transition-colors">
-              Home
-            </Link>
-            <ChevronRight size={14} />
-            <span className="text-white/80">Asphalt Driveway Cost Calculator</span>
-          </nav>
-
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-teal-500/25 to-emerald-500/15 border border-teal-500/40 text-teal-200 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold mb-5 shadow-[0_0_20px_rgba(20,184,166,0.25)]">
-            <DollarSign size={16} className="text-teal-400" />
-            Budget & Quote Estimator
-          </div>
+         
 
           <h1 className="hero-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight mb-4 leading-tight">
             <span className="bg-gradient-to-r from-teal-300 via-emerald-300 to-yellow-300 bg-clip-text text-transparent">
