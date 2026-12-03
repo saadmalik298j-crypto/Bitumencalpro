@@ -183,19 +183,7 @@ export default function HowToPronounceBitumenPage() {
         <div className="absolute inset-0 bg-gradient-to-br from-violet-600/20 to-teal-600/10 pointer-events-none" />
         <div className="absolute -top-32 -right-32 w-[400px] h-[400px] rounded-full bg-violet-500/10 blur-[100px] pointer-events-none" />
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <nav aria-label="Breadcrumb" className="flex items-center flex-wrap gap-1.5 text-sm text-white/75 mb-8">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <ChevronRight size={13} />
-            <Link href="/blog" className="hover:text-white transition-colors">Blog</Link>
-            <ChevronRight size={13} />
-            <span className="text-white/90 font-medium">How to Pronounce Bitumen</span>
-          </nav>
-          <div className="flex flex-wrap items-center gap-3 mb-5">
-            <span className="inline-flex items-center gap-1.5 bg-violet-500/20 border border-violet-400/30 text-violet-300 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
-              <Mic size={12} />
-              Bitumen Fundamentals
-            </span>
-          </div>
+       
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight mb-6 max-w-4xl">
             How to Pronounce Bitumen: British, American and Australian English
           </h1>

@@ -310,22 +310,7 @@ export default function AsphaltPavingTemperaturePage() {
       <div className="bg-gradient-to-br from-slate-800 via-slate-900 to-slate-800 border-b border-slate-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10">
 
-          {/* Breadcrumb */}
-          <nav aria-label="Breadcrumb" className="flex items-center gap-1 text-sm text-slate-400 mb-6">
-            <Link href="/" className="hover:text-teal-400 transition-colors">Home</Link>
-            <ChevronRight className="w-3 h-3" />
-            <Link href="/blog" className="hover:text-teal-400 transition-colors">Blog</Link>
-            <ChevronRight className="w-3 h-3" />
-            <span className="text-slate-300 truncate">Asphalt Paving Temperature Chart</span>
-          </nav>
-
-          <div className="mb-4">
-            <span className="inline-flex items-center gap-1.5 bg-orange-500/10 border border-orange-500/30 text-orange-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide">
-              <Thermometer className="w-3 h-3" />
-              Paving Temperature &amp; Weather
-            </span>
-          </div>
-
+       
           {/* H1 */}
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5 max-w-4xl">
             Asphalt Paving Temperature Chart

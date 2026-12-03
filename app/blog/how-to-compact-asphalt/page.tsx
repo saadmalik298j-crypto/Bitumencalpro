@@ -296,22 +296,6 @@ export default function HowToCompactAsphaltPage() {
       <div className="bg-gradient-to-br from-slate-800 via-slate-900 to-slate-800 border-b border-slate-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10">
 
-          {/* Breadcrumb */}
-          <nav aria-label="Breadcrumb" className="flex items-center gap-1 text-sm text-slate-400 mb-6">
-            <Link href="/" className="hover:text-teal-400 transition-colors">Home</Link>
-            <ChevronRight className="w-3 h-3" />
-            <Link href="/blog" className="hover:text-teal-400 transition-colors">Blog</Link>
-            <ChevronRight className="w-3 h-3" />
-            <span className="text-slate-300 truncate">How to Compact Asphalt</span>
-          </nav>
-
-          {/* Category Badge */}
-          <div className="mb-4">
-            <span className="inline-flex items-center gap-1.5 bg-teal-500/10 border border-teal-500/30 text-teal-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide">
-              <Layers className="w-3 h-3" />
-              Paving Operations &amp; Quality Control
-            </span>
-          </div>
 
           {/* H1 */}
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5 max-w-4xl">

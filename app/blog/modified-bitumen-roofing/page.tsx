@@ -283,29 +283,7 @@ export default function ModifiedBitumenRoofingPage() {
 
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb */}
-          <nav
-            aria-label="Breadcrumb"
-            className="flex items-center flex-wrap gap-1.5 text-sm text-white/55 mb-8"
-          >
-            <Link href="/" className="hover:text-white transition-colors">
-              Home
-            </Link>
-            <ChevronRight size={13} />
-            <Link href="/blog" className="hover:text-white transition-colors">
-              Blog
-            </Link>
-            <ChevronRight size={13} />
-            <span className="text-white/90 font-medium">Modified Bitumen Roofing</span>
-          </nav>
-
-          {/* Category badge */}
-          <div className="flex flex-wrap items-center gap-3 mb-5">
-            <span className="inline-flex items-center gap-1.5 bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
-              <HomeIcon size={12} />
-              Roofing &amp; Waterproofing
-            </span>
-          </div>
-
+        
           {/* H1 */}
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight mb-6 max-w-4xl">
             Modified Bitumen Roofing: The Complete Guide for Flat and Low-Slope Roofs
