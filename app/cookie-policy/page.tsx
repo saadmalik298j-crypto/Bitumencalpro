@@ -282,13 +282,13 @@ export default function CookiePolicyPage() {
               . We may update this page if our cookies or service providers change.
             </p>
             <p className="text-sm sm:text-[15px] text-slate-700">
-              Questions? Contact <strong>Nabeel Awan</strong> (BitumenCalcPro, Islamabad, Pakistan)
+              If you have any questions? Contact us
               at{" "}
               <a
                 href="mailto:contact@bitumencalcpro.com"
                 className="text-teal-700 hover:text-teal-800 underline underline-offset-2 font-medium"
               >
-                contact@bitumencalcpro.com
+                contact@bitumencalcpro.com or contact via <Link href='/contact-us'>form</Link>. 
               </a>
               .
             </p>

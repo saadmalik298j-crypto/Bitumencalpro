@@ -248,7 +248,7 @@ export default function DrivewayCostPage() {
 
             <p>
               To convert, multiply cost per ft² by 9 to get cost per square yard. The first step is explained in detail on our{" "}
-              <Link href="/asphalt-tonnage-calculator/" className="text-teal-300 underline font-semibold">
+              <Link href="/asphalt-tonnage-calculator" className="text-teal-300 underline font-semibold">
                 asphalt tonnage calculator
               </Link>{" "}
               page.
@@ -650,11 +650,11 @@ export default function DrivewayCostPage() {
             </ul>
             <p className="text-sm text-white/70 pt-2">
               If you plan a tack coat between layers, work out the binder with the{" "}
-              <Link href="/tack-coat-calculator/" className="text-teal-300 underline font-semibold">
+              <Link href="/tack-coat-calculator" className="text-teal-300 underline font-semibold">
                 tack coat calculator
               </Link>
               . If you plan to use recycled material, see the{" "}
-              <Link href="/asphalt-millings-calculator/" className="text-teal-300 underline font-semibold">
+              <Link href="/asphalt-millings-calculator" className="text-teal-300 underline font-semibold">
                 Free asphalt millings calculator
               </Link>
               .

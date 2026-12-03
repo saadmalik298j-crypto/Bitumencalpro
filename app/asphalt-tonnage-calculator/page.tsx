@@ -654,15 +654,15 @@ export default function AsphaltTonnagePage() {
                 bitumen calculator Free
               </Link>{" "}
               to get binder weight, litres, and order quantity for a mix design. The{" "}
-              <Link href="/tack-coat-calculator/" className="text-teal-300 underline font-semibold">
+              <Link href="/tack-coat-calculator" className="text-teal-300 underline font-semibold">
                 tack coat calculator
               </Link>{" "}
               covers the sprayed layer under each lift. The{" "}
-              <Link href="/asphalt-driveway-cost-calculator/" className="text-teal-300 underline font-semibold">
+              <Link href="/asphalt-driveway-cost-calculator" className="text-teal-300 underline font-semibold">
 cost of asphalt driveway calculator
               </Link>{" "}
               turns tonnage into a budget. The{" "}
-              <Link href="/asphalt-millings-calculator/" className="text-teal-300 underline font-semibold">
+              <Link href="/asphalt-millings-calculator" className="text-teal-300 underline font-semibold">
                 asphalt milling calculator
               </Link>{" "}
               does the same weight math for recycled material.
