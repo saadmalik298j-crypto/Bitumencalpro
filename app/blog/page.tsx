@@ -524,19 +524,11 @@ export default function BlogPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           {/* Breadcrumb */}
-          <nav aria-label="Breadcrumb" className="flex items-center justify-center gap-2 text-sm text-white/60 mb-8">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <ChevronRight size={14} />
-            <span className="text-white font-medium">Blog</span>
-          </nav>
-
-          <div className="inline-flex items-center gap-2 bg-teal-500/20 border border-teal-400/30 text-teal-200 px-5 py-2 rounded-full text-sm font-bold mb-6">
-            <Rss size={15} />
-          Blog
-          </div>
+         
+       
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-white mb-6 leading-tight drop-shadow-2xl">
-            <span className="bg-gradient-to-r from-orange-400 to-yellow-300 bg-clip-text text-transparent">Blog</span>{" "}
+            <span className="bg-gradient-to-r from-orange-400 to-yellow-300 bg-clip-text text-transparent">BitumenCalcPro Blog</span>{" "}
         
           </h1>
 
