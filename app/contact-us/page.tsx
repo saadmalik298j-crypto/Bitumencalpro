@@ -61,7 +61,7 @@ export default function ContactUsPage() {
       />
 
       <div className="bg-slate-50 text-slate-700 min-h-screen py-10 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <article className="max-w-2xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+        <article className="max-w-4xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
           {/* Header */}
           <header className="border-t-4 border-teal-600 px-6 sm:px-10 pt-8 sm:pt-10 pb-6">
             <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
