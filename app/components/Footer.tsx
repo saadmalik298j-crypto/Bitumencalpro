@@ -218,10 +218,9 @@ We offer best civil engineering calculators and technical guides for contractors
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-slate-800 pt-6 inline-flex items-center gap-2 text-xs text-slate-400">
-         BitumenCalcPro©All rights reserved 2026
-        
-        </div>
+      <div className="border-t border-slate-800 pt-6 text-center text-xs text-slate-400">
+  BitumenCalcPro © All rights reserved 2026
+</div>
 
       </div>
     </footer>
