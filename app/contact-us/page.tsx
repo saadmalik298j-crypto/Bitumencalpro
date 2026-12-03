@@ -84,6 +84,11 @@ export default function ContactUsPage() {
             </p>
           </header>
 
+          {/* Form */}
+          <div className="rounded-3xl bg-white border border-slate-200/80 shadow-lg shadow-slate-900/5 p-6 sm:p-10 mb-8">
+            <ContactForm />
+          </div>
+
           {/* Quick info */}
           <dl className="grid gap-3 sm:grid-cols-3 mb-6 text-sm">
             <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200/80 p-4 shadow-sm">
@@ -126,7 +131,7 @@ export default function ContactUsPage() {
           {/* Direct email */}
           <a
             href="mailto:contact@bitumencalcpro.com"
-            className="group flex items-center gap-4 rounded-2xl bg-teal-700 hover:bg-teal-800 transition-colors p-4 sm:p-5 mb-6 shadow-md shadow-teal-900/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2"
+            className="group flex items-center gap-4 rounded-2xl bg-teal-700 hover:bg-teal-800 transition-colors p-4 sm:p-5 shadow-md shadow-teal-900/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2"
           >
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15 text-white">
               <svg {...iconProps}>
@@ -142,10 +147,6 @@ export default function ContactUsPage() {
             </span>
           </a>
 
-          {/* Form */}
-          <div className="rounded-3xl bg-white border border-slate-200/80 shadow-lg shadow-slate-900/5 p-6 sm:p-10">
-            <ContactForm />
-          </div>
         </div>
       </div>
     </>
