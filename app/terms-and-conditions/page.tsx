@@ -53,14 +53,6 @@ export default function TermsPage() {
         <article className="max-w-4xl mx-auto bg-white border border-slate-200/90 rounded-2xl shadow-sm p-6 sm:p-10 lg:p-12 space-y-8 text-[15px] sm:text-base leading-7">
           {/* Unified Document Header */}
           <header className="border-b border-slate-200 pb-7">
-            <nav aria-label="Breadcrumb" className="text-xs sm:text-sm text-slate-500 mb-4">
-              <Link href="/" className="hover:text-slate-900 transition-colors">
-                Home
-              </Link>
-              <span className="mx-2 text-slate-400">/</span>
-              <span className="text-slate-800 font-medium">Terms and Conditions</span>
-            </nav>
-
             <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200/80 mb-3">
               Terms of Service
             </div>
