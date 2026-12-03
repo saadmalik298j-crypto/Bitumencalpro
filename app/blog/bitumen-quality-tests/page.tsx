@@ -272,7 +272,7 @@ export default function BitumenQualityTestsPage() {
             <span className="w-1 h-1 rounded-full bg-white/30" />
             <span className="flex items-center gap-1.5"><Clock size={13} />16 min read</span>
             <span className="w-1 h-1 rounded-full bg-white/30" />
-            <span className="text-white/50">By BitumenCalcPro</span>
+            <span className="text-white/50">By Nabeel Awan</span>
           </div>
         </div>
       </div>

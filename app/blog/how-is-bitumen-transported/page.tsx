@@ -343,7 +343,7 @@ export default function HowIsBitumenTransportedPage() {
               20 min read
             </span>
             <span className="w-1 h-1 rounded-full bg-white/30" />
-            <span className="text-white/75">By BitumenCalcPro</span>
+            <span className="text-white/75">By Nabeel Awan</span>
           </div>
         </div>
       </div>
