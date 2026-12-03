@@ -24,25 +24,6 @@ export const metadata: Metadata = {
   },
 };
 
-const faqs = [
-  {
-    q: "How quickly will I get a reply?",
-    a: "We usually reply within 1 to 2 business days. Bug reports and calculation errors are checked first.",
-  },
-  {
-    q: "What should I include when reporting a wrong result?",
-    a: "Include the calculator name, the exact values you entered, the units you used, and the result you expected. This helps us reproduce the problem quickly.",
-  },
-  {
-    q: "Can I suggest a new calculator?",
-    a: "Yes. Describe the calculation, the formula or standard you normally use, and a sample example if you have one.",
-  },
-  {
-    q: "Are the results suitable for final engineering decisions?",
-    a: "Our calculators give estimates for planning and learning. Please confirm critical values against your project specifications and a qualified engineer.",
-  },
-];
-
 const iconProps = {
   xmlns: "http://www.w3.org/2000/svg",
   viewBox: "0 0 24 24",
@@ -81,16 +62,6 @@ export default function ContactUsPage() {
     },
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.q,
-      acceptedAnswer: { "@type": "Answer", text: f.a },
-    })),
-  };
-
   return (
     <>
       <Script
@@ -98,12 +69,6 @@ export default function ContactUsPage() {
         type="application/ld+json"
         strategy="beforeInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}
-      />
-      <Script
-        id="schema-contact-faq"
-        type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
       <div className="min-h-screen bg-slate-100 py-10 sm:py-16 px-4 sm:px-6 lg:px-8 text-slate-700">
@@ -166,7 +131,7 @@ export default function ContactUsPage() {
           {/* Direct email */}
           <a
             href="mailto:contact@bitumencalcpro.com"
-            className="group flex items-center gap-4 rounded-2xl bg-teal-700 hover:bg-teal-800 transition-colors p-4 sm:p-5 mb-8 shadow-md shadow-teal-900/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2"
+            className="group flex items-center gap-4 rounded-2xl bg-teal-700 hover:bg-teal-800 transition-colors p-4 sm:p-5 shadow-md shadow-teal-900/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2"
           >
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15 text-white">
               <svg {...iconProps}>
@@ -182,31 +147,6 @@ export default function ContactUsPage() {
             </span>
           </a>
 
-          {/* FAQ */}
-          <section aria-labelledby="faq-heading">
-            <h2 id="faq-heading" className="text-2xl font-bold text-slate-900 mb-4">
-              Common questions
-            </h2>
-            <div className="space-y-3">
-              {faqs.map((f) => (
-                <details
-                  key={f.q}
-                  className="group rounded-2xl bg-white border border-slate-200 shadow-sm p-4 sm:p-5"
-                >
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-slate-900 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">
-                    {f.q}
-                    <span
-                      aria-hidden="true"
-                      className="text-teal-700 text-xl leading-none transition-transform group-open:rotate-45"
-                    >
-                      +
-                    </span>
-                  </summary>
-                  <p className="mt-3 text-sm sm:text-[15px] leading-7 text-slate-600">{f.a}</p>
-                </details>
-              ))}
-            </div>
-          </section>
         </div>
       </div>
     </>
