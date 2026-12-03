@@ -26,7 +26,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-              Precision civil engineering calculators, mix design algorithms, and technical paving guides built for contractors, engineers, and students worldwide.
+We offer best civil engineering calculators and technical guides for contractors, engineers, and students worldwide.
             </p>
 
             {/* Author, Location & Contact Details */}
@@ -159,11 +159,11 @@ export default function Footer() {
             </div>
 
             <div>
-              <p className="text-teal-400 font-bold text-xs uppercase tracking-wider mb-3">Company</p>
+              <p className="text-teal-400 font-bold text-xs uppercase tracking-wider mb-3">Pages</p>
               <ul className="space-y-2.5">
                 <li>
                   <Link href="/blog" className="text-slate-300 hover:text-white transition-colors text-sm">
-                    Engineering Hub
+                    Blog
                   </Link>
                 </li>
                 <li>
@@ -174,6 +174,11 @@ export default function Footer() {
                 <li>
                   <Link href="/contact-us" className="text-slate-300 hover:text-white transition-colors text-sm">
                     Contact Us
+                  </Link>
+                </li>
+                 <li>
+                  <Link href="/sitemap-0.xml" className="text-slate-300 hover:text-white transition-colors text-sm">
+                    Sitemap.xml
                   </Link>
                 </li>
               </ul>
@@ -188,8 +193,13 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/cookie-policy" className="text-slate-300 hover:text-white transition-colors text-sm">
+                    Cookie Policy
+                  </Link>
+                </li>
+                <li>
                   <Link href="/terms-and-conditions" className="text-slate-300 hover:text-white transition-colors text-sm">
-                    Terms & Conditions
+                    Terms &amp; Conditions
                   </Link>
                 </li>
                 <li>
@@ -208,11 +218,9 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-400">
-          <p>BitumenCalcPro©All rights reserved 2026</p>
-          <p className="text-slate-400 text-center max-w-xl">
-            BitumenCalcPro provides technical Calculators for estimation & educational purposes. Always verify final pavement orders with a certified civil engineer.
-          </p>
+        <div className="border-t border-slate-800 pt-6 inline-flex items-center gap-2 text-xs text-slate-400">
+         BitumenCalcPro©All rights reserved 2026
+        
         </div>
 
       </div>

@@ -166,17 +166,6 @@ export default function DrivewayCostPage() {
             Instantly estimate material weight, delivery costs, base preparation, and total paving budgets. Test contractor quotes with transparent cost-per-square-foot breakdowns.
           </p>
 
-          <div className="flex flex-wrap gap-2.5 mb-10">
-            {["Custom Price Per Ton", "Full Cost Breakdown", "Includes Base & Extras", "100% Free Tool"].map((b) => (
-              <span
-                key={b}
-                className="inline-flex items-center gap-1.5 bg-white/10 border border-white/15 text-white/90 text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm"
-              >
-                <CheckCircle2 size={13} className="text-teal-400" />
-                {b}
-              </span>
-            ))}
-          </div>
 
           {/* CALCULATOR WIDGET AT TOP */}
           <div className="bg-slate-900 border border-white/15 rounded-3xl p-2 sm:p-4 shadow-2xl shadow-teal-950/20">
@@ -187,7 +176,7 @@ export default function DrivewayCostPage() {
 
       {/* BELOW CONTENT SECTION WITH ENHANCED STYLING & EXACT TEXT */}
       <article className="py-16 text-white/90 leading-relaxed">
-        <div className="max-w-4xl mx-auto px-5 sm:px-6 lg:px-8 space-y-14 text-base sm:text-lg">
+        <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 space-y-14 text-base sm:text-lg">
           {/* INTRO PARAGRAPHS */}
           <div className="space-y-5 bg-slate-800/60 border border-white/15 p-6 sm:p-8 rounded-3xl shadow-2xl relative overflow-hidden">
             <div className="absolute top-0 right-0 w-32 h-32 bg-teal-500/10 rounded-full blur-2xl pointer-events-none" />

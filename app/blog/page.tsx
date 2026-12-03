@@ -532,122 +532,26 @@ export default function BlogPage() {
 
           <div className="inline-flex items-center gap-2 bg-teal-500/20 border border-teal-400/30 text-teal-200 px-5 py-2 rounded-full text-sm font-bold mb-6">
             <Rss size={15} />
-            Knowledge Hub
+          Blog
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-white mb-6 leading-tight drop-shadow-2xl">
-            <span className="bg-gradient-to-r from-orange-400 to-yellow-300 bg-clip-text text-transparent">Bitumen</span>{" "}
-            Knowledge Hub
+            <span className="bg-gradient-to-r from-orange-400 to-yellow-300 bg-clip-text text-transparent">Blog</span>{" "}
+        
           </h1>
 
           <p className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-medium">
-            Expert guides on bitumen, asphalt mix design, road construction, and pavement engineering — written for engineers, contractors, and professionals.
+            Explore expert guides on bitumen, asphalt mix design, road construction, and pavement engineering , written for engineers, contractors, and professionals.
           </p>
         </div>
       </div>
 
-      {/* ── FEATURED POST ── */}
-      <section className="py-12 relative">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          <div className="flex items-center gap-3 mb-8">
-            <div className="h-px flex-1 bg-white/10" />
-            <span className="text-white/50 text-sm font-semibold uppercase tracking-widest flex items-center gap-2">
-              <BookOpen size={14} />
-              Featured Article
-            </span>
-            <div className="h-px flex-1 bg-white/10" />
-          </div>
-
-          {/* Featured Card */}
-          <article className="group relative bg-gradient-to-br from-white/10 to-white/5 border border-white/15 rounded-[2rem] overflow-hidden shadow-2xl hover:border-white/30 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
-            <div className="absolute inset-0 bg-gradient-to-tr from-teal-500/10 to-orange-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none rounded-[2rem]" />
-
-            <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[420px]">
-              {/* Image */}
-              <div className="relative w-full aspect-[4/3] lg:aspect-auto min-h-[280px] lg:min-h-[420px] overflow-hidden">
-                <Image
-                  src={featuredPost.image}
-                  alt={featuredPost.imageAlt}
-                  fill
-                  loading="eager"
-                  fetchPriority="high"
-                  priority
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                />
-                {/* Overlay gradient for text readability on mobile */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent lg:hidden" />
-              </div>
-
-              {/* Content */}
-              <div className="relative z-10 flex flex-col justify-center p-8 md:p-10 lg:p-12">
-                {/* Category + Featured badge */}
-                <div className="flex flex-wrap items-center gap-3 mb-5">
-                  <span className="inline-flex items-center gap-1.5 bg-orange-500/20 border border-orange-400/30 text-orange-300 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
-                    ⭐ Featured
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 bg-teal-500/20 border border-teal-400/30 text-teal-300 text-xs font-semibold px-3 py-1.5 rounded-full">
-                    {featuredPost.category}
-                  </span>
-                </div>
-
-                <h2 className="text-2xl sm:text-3xl font-black text-white mb-4 leading-tight">
-                  {featuredPost.title}
-                </h2>
-
-                <p className="text-white/70 text-base leading-relaxed mb-6">
-                  {featuredPost.excerpt}
-                </p>
-
-                {/* Meta */}
-                <div className="flex items-center gap-4 text-white/50 text-sm mb-8">
-                  <span className="flex items-center gap-1.5">
-                    <Calendar size={13} />
-                    <time dateTime={featuredPost.dateISO}>{featuredPost.date}</time>
-                  </span>
-                  <span className="w-1 h-1 rounded-full bg-white/30" />
-                  <span className="flex items-center gap-1.5">
-                    <Clock size={13} />
-                    {featuredPost.readTime}
-                  </span>
-                </div>
-
-                {/* Tags */}
-                <div className="flex flex-wrap gap-2 mb-8">
-                  {featuredPost.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="bg-white/5 border border-white/10 text-white/60 text-xs px-3 py-1 rounded-full"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-
-                <Link
-                  href={`/blog/${featuredPost.slug}`}
-                  className="inline-flex items-center gap-3 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-400 hover:to-orange-500 active:scale-95 text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_20px_rgba(249,115,22,0.35)] hover:shadow-[0_0_30px_rgba(249,115,22,0.55)] w-fit"
-                >
-                  Read Full Article
-                  <ArrowRight size={16} />
-                </Link>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
+    
 
       {/* ── ALL POSTS GRID ── */}
       <section className="py-12 pb-24 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="h-px flex-1 bg-white/10" />
-            <span className="text-white/50 text-sm font-semibold uppercase tracking-widest">
-              All Articles
-            </span>
-            <div className="h-px flex-1 bg-white/10" />
-          </div>
+         
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {POSTS.map((post) => (

@@ -16,13 +16,14 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Bitumen Calculator", href: "/" },
+    { name: "Asphalt Tonnage", href: "/asphalt-tonnage-calculator" },
+    { name: "Asphalt Millings", href: "/asphalt-millings-calculator" },
+    { name: "Driveway Cost", href: "/asphalt-driveway-cost-calculator" },
     { name: "Blog", href: "/blog" },
-    { name: "About", href: "/about-us" },
-    { name: "Privacy", href: "/privacy-policy" },
   ];
 
   return (
-    <header className="bg-white/10 backdrop-blur-xl sticky top-0 z-50 border-b border-white/20 shadow-md transition-all duration-300">
+    <header className="bg-slate-900/90 backdrop-blur-xl sticky top-0 z-50 border-b border-white/15 shadow-md transition-all duration-300">
       <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-3.5 flex justify-between items-center">
         {/* Logo */}
         <Link
@@ -38,29 +39,23 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex gap-7 items-center">
+        <nav className="hidden md:flex gap-3 items-center">
           {navLinks.map((link) => {
             const isActive = pathname === link.href;
             return (
               <Link
                 key={link.name}
                 href={link.href}
-                className={`font-semibold text-sm transition-all py-1 px-3 rounded-lg ${
-                  isActive
-                    ? "text-white bg-white/20 shadow-sm"
-                    : "text-white/80 hover:text-white hover:bg-white/10"
-                }`}
+                className={`font-semibold text-sm transition-all py-1 px-3 rounded-lg ${isActive
+                  ? "text-white bg-white/20 shadow-sm"
+                  : "text-white/80 hover:text-white hover:bg-white/10"
+                  }`}
               >
                 {link.name}
               </Link>
             );
           })}
-          <Link
-            href="/contact-us"
-            className="bg-white text-teal-700 hover:bg-teal-50 px-5 py-2 rounded-full font-bold transition-all text-sm shadow-sm hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"
-          >
-            Contact Us
-          </Link>
+
         </nav>
 
         {/* Mobile Menu Toggle Button */}
@@ -84,23 +79,16 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className={`text-base font-semibold block px-4 py-3 rounded-xl transition-all ${
-                  isActive
-                    ? "text-white bg-white/20 font-bold border border-white/20"
-                    : "text-white/90 hover:text-white hover:bg-white/10"
-                }`}
+                className={`text-base font-semibold block px-4 py-3 rounded-xl transition-all ${isActive
+                  ? "text-white bg-white/20 font-bold border border-white/20"
+                  : "text-white/90 hover:text-white hover:bg-white/10"
+                  }`}
               >
                 {link.name}
               </Link>
             );
           })}
-          <Link
-            href="/contact-us"
-            onClick={() => setIsOpen(false)}
-            className="text-teal-700 bg-white hover:bg-teal-50 font-bold block px-4 py-3 rounded-xl text-center mt-1 shadow-md transition-all text-base"
-          >
-            Contact Us
-          </Link>
+  
         </nav>
       )}
     </header>
