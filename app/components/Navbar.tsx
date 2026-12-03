@@ -3,15 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
-import {
-  Menu,
-  X,
-  Calculator,
-  BookOpen,
-  Info,
-  Mail,
-  ChevronRight,
-} from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const DESKTOP_LINKS = [
   { name: "Bitumen Calculator", href: "/" },
@@ -21,19 +13,15 @@ const DESKTOP_LINKS = [
   { name: "Blog", href: "/blog" },
 ];
 
-const MOBILE_CALCULATORS = [
+const MOBILE_LINKS = [
   { name: "Bitumen Calculator", href: "/" },
-  { name: "Asphalt Tonnage Calculator", href: "/asphalt-tonnage-calculator" },
-  { name: "Asphalt Millings Calculator", href: "/asphalt-millings-calculator" },
-  { name: "Driveway Cost Calculator", href: "/asphalt-driveway-cost-calculator" },
-  { name: "Tack Coat Calculator", href: "/tack-coat-calculator" },
-  { name: "Bitumen Tank Volume", href: "/bitumen-tank-volume-calculator" },
-];
-
-const MOBILE_INFO = [
-  { name: "Blog & Engineering Guides", href: "/blog", icon: BookOpen },
-  { name: "About Us", href: "/about-us", icon: Info },
-  { name: "Contact Us", href: "/contact-us", icon: Mail },
+  { name: "Asphalt Tonnage", href: "/asphalt-tonnage-calculator" },
+  { name: "Asphalt Millings", href: "/asphalt-millings-calculator" },
+  { name: "Driveway Cost", href: "/asphalt-driveway-cost-calculator" },
+  { name: "Tack Coat", href: "/tack-coat-calculator" },
+  { name: "Tank Volume", href: "/bitumen-tank-volume-calculator" },
+  { name: "Blog", href: "/blog" },
+  { name: "Contact Us", href: "/contact-us" },
 ];
 
 export default function Navbar() {
@@ -46,25 +34,14 @@ export default function Navbar() {
 
   useEffect(() => {
     if (!isOpen) return;
-
-    const handleKeyDown = (e: KeyboardEvent) => {
+    const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpenForPath(null);
     };
-
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    window.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
-    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
   }, [isOpen]);
 
-  const toggleMenu = () => {
-    setOpenForPath((prev) => (prev === pathname ? null : pathname));
-  };
-
+  const toggleMenu = () => setOpenForPath((prev) => (prev === pathname ? null : pathname));
   const closeMenu = () => setOpenForPath(null);
 
   return (
@@ -107,7 +84,7 @@ export default function Navbar() {
         {/* Mobile Menu Toggle Button */}
         <button
           type="button"
-          className="md:hidden inline-flex items-center justify-center w-10 h-10 text-white rounded-xl bg-white/10 hover:bg-white/20 active:scale-95 border border-white/20 transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400"
+          className="md:hidden inline-flex items-center justify-center w-10 h-10 text-white rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 transition-colors"
           onClick={toggleMenu}
           aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={isOpen}
@@ -117,95 +94,36 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Navigation Drawer + Tap-Outside Backdrop */}
+      {/* Simple Mobile Menu */}
       {isOpen && (
         <>
           <div
             aria-hidden="true"
             onClick={closeMenu}
-            className="md:hidden fixed inset-x-0 top-16 h-[100dvh] bg-slate-950/70 backdrop-blur-xs z-40"
+            className="md:hidden fixed inset-x-0 top-16 h-[100dvh] bg-black/40 z-40"
           />
           <nav
             id="mobile-navigation"
             aria-label="Mobile navigation"
-            className="md:hidden absolute top-full left-0 right-0 z-50 bg-slate-900 border-t border-b border-white/15 shadow-2xl max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain animate-slide-down"
+            className="md:hidden absolute top-full left-0 right-0 z-50 bg-slate-900 border-t border-b border-white/15 px-4 py-3 flex flex-col gap-1 shadow-2xl max-h-[calc(100dvh-4rem)] overflow-y-auto"
           >
-            <div className="px-4 py-4 space-y-5">
-              {/* Calculators Group */}
-              <div>
-                <p className="px-2 mb-2 text-[11px] font-bold uppercase tracking-wider text-teal-400">
-                  Calculators
-                </p>
-                <ul className="space-y-1">
-                  {MOBILE_CALCULATORS.map((link) => {
-                    const isActive = isRouteActive(link.href);
-                    return (
-                      <li key={link.href}>
-                        <Link
-                          href={link.href}
-                          onClick={closeMenu}
-                          className={`flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-[15px] font-semibold transition-colors ${
-                            isActive
-                              ? "bg-teal-500/20 text-teal-300 border border-teal-400/30"
-                              : "text-slate-100 hover:bg-white/10 active:bg-white/15"
-                          }`}
-                        >
-                          <span className="flex items-center gap-3">
-                            <Calculator
-                              size={17}
-                              className={isActive ? "text-teal-300" : "text-slate-400"}
-                            />
-                            {link.name}
-                          </span>
-                          <ChevronRight
-                            size={16}
-                            className={isActive ? "text-teal-300" : "text-slate-500"}
-                          />
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-
-              {/* Guides & Site Info Group */}
-              <div className="pt-4 border-t border-white/10">
-                <p className="px-2 mb-2 text-[11px] font-bold uppercase tracking-wider text-teal-400">
-                  Resources &amp; Info
-                </p>
-                <ul className="space-y-1">
-                  {MOBILE_INFO.map((item) => {
-                    const Icon = item.icon;
-                    const isActive = isRouteActive(item.href);
-                    return (
-                      <li key={item.href}>
-                        <Link
-                          href={item.href}
-                          onClick={closeMenu}
-                          className={`flex items-center justify-between min-h-[44px] px-3.5 py-2.5 rounded-xl text-[15px] font-semibold transition-colors ${
-                            isActive
-                              ? "bg-teal-500/20 text-teal-300 border border-teal-400/30"
-                              : "text-slate-100 hover:bg-white/10 active:bg-white/15"
-                          }`}
-                        >
-                          <span className="flex items-center gap-3">
-                            <Icon
-                              size={17}
-                              className={isActive ? "text-teal-300" : "text-slate-400"}
-                            />
-                            {item.name}
-                          </span>
-                          <ChevronRight
-                            size={16}
-                            className={isActive ? "text-teal-300" : "text-slate-500"}
-                          />
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            </div>
+            {MOBILE_LINKS.map((link) => {
+              const isActive = isRouteActive(link.href);
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={closeMenu}
+                  className={`px-3.5 py-2.5 rounded-lg text-[15px] font-medium transition-colors ${
+                    isActive
+                      ? "text-white bg-white/15 font-semibold"
+                      : "text-slate-200 hover:text-white hover:bg-white/10"
+                  }`}
+                >
+                  {link.name}
+                </Link>
+              );
+            })}
           </nav>
         </>
       )}
