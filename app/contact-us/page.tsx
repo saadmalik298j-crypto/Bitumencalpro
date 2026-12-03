@@ -71,7 +71,7 @@ export default function ContactUsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}
       />
 
-      <div className="min-h-screen bg-gradient-to-b from-teal-50/70 via-white to-slate-50 py-10 sm:py-16 px-4 sm:px-6 lg:px-8 text-slate-700">
+      <div className="min-h-screen bg-slate-100 py-10 sm:py-16 px-4 sm:px-6 lg:px-8 text-slate-700">
         <div className="max-w-2xl mx-auto">
           {/* Header */}
           <header className="text-center mb-8 sm:mb-10">
@@ -85,13 +85,13 @@ export default function ContactUsPage() {
           </header>
 
           {/* Form */}
-          <div className="rounded-3xl bg-white border border-slate-200/80 shadow-lg shadow-slate-900/5 p-6 sm:p-10 mb-8">
+          <div className="rounded-3xl bg-white border border-slate-200 shadow-lg shadow-slate-900/5 p-6 sm:p-10 mb-8">
             <ContactForm />
           </div>
 
           {/* Quick info */}
           <dl className="grid gap-3 sm:grid-cols-3 mb-6 text-sm">
-            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200/80 p-4 shadow-sm">
+            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200 p-4 shadow-sm">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
                 <svg {...iconProps}>
                   <circle cx="12" cy="12" r="9" />
@@ -103,7 +103,7 @@ export default function ContactUsPage() {
                 <dd className="text-slate-600">1 to 2 business days</dd>
               </div>
             </div>
-            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200/80 p-4 shadow-sm">
+            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200 p-4 shadow-sm">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
                 <svg {...iconProps}>
                   <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" />
@@ -115,7 +115,7 @@ export default function ContactUsPage() {
                 <dd className="text-slate-600">Islamabad, Pakistan</dd>
               </div>
             </div>
-            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200/80 p-4 shadow-sm">
+            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200 p-4 shadow-sm">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
                 <svg {...iconProps}>
                   <path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12Z" />
