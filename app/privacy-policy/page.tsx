@@ -316,24 +316,19 @@ export default function PrivacyPolicyPage() {
 
           <section className="pt-6 border-t border-slate-100">
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">10. Contact Us</h2>
-            <p className="text-sm sm:text-[15px] text-slate-700">
-              <strong>BitumenCalcPro</strong> &middot; Nabeel Awan &middot; Islamabad, Pakistan
-              <br />
-              Email:{" "}
-              <a
+              <p className="text-sm sm:text-[15px] text-slate-700">
+              You you can contact us via  <a
                 href="mailto:contact@bitumencalcpro.com"
                 className="text-teal-700 hover:text-teal-800 underline underline-offset-2 font-medium"
               >
                 contact@bitumencalcpro.com
-              </a>{" "}
-              &middot;{" "}
-              <Link
+              </a>{" "} or via our <Link
                 href="/contact-us"
                 className="text-teal-700 hover:text-teal-800 underline underline-offset-2 font-medium"
               >
-                Contact Form
+                Contact page
               </Link>
-            </p>
+              </p>
           </section>
         </article>
       </div>
