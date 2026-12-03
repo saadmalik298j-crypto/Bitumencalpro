@@ -65,19 +65,18 @@ export default function DisclaimerPage() {
               Engineering &amp; Legal Notice
             </div>
 
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-2">
               Disclaimer
             </h1>
-            <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-4">
-              Important information regarding the mathematical assumptions, estimation boundaries,
-              and advertising disclosures on BitumenCalcPro.
-            </p>
-
-            <p className="text-sm text-slate-500">
+            <p className="text-base sm:text-[17px] text-slate-600 mb-3">
               Last updated:{" "}
-              <time dateTime="2026-12-03" className="font-medium text-slate-700">
+              <time dateTime="2026-12-03" className="font-semibold text-slate-800">
                 December 3, 2026
               </time>
+            </p>
+            <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+              Important information regarding the mathematical assumptions, estimation boundaries,
+              and advertising disclosures on BitumenCalcPro.
             </p>
           </header>
 

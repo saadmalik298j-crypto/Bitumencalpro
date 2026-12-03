@@ -65,19 +65,18 @@ export default function PrivacyPolicyPage() {
               Legal &amp; Privacy
             </div>
 
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-2">
               Privacy Policy
             </h1>
-            <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-4">
-              This Privacy Policy explains how BitumenCalcPro handles information when you use our
-              calculators, read our guides, or contact our team.
-            </p>
-
-            <p className="text-sm text-slate-500">
+            <p className="text-base sm:text-[17px] text-slate-600 mb-3">
               Last updated:{" "}
-              <time dateTime="2026-12-03" className="font-medium text-slate-700">
+              <time dateTime="2026-12-03" className="font-semibold text-slate-800">
                 December 3, 2026
               </time>
+            </p>
+            <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+              This Privacy Policy explains how BitumenCalcPro handles information when you use our
+              calculators, read our guides, or contact our team.
             </p>
           </header>
 
