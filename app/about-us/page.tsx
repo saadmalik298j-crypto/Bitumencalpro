@@ -118,9 +118,7 @@ export default function AboutUsPage() {
         <article className="max-w-4xl mx-auto bg-white border border-slate-200/90 rounded-2xl shadow-sm p-6 sm:p-10 lg:p-12 space-y-8 text-[15px] sm:text-base leading-7">
          
 
-            <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200/80 mb-3">
-              About BitumenCalcPro
-            </div>
+           
 
             <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
               About Us
