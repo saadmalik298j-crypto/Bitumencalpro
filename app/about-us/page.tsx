@@ -370,9 +370,9 @@ export default function AboutUsPage() {
             </h2>
             <p>
               BitumenCalcPro is completely free with no subscriptions, accounts, or gated tools.
-              Hosting, domain maintenance, and ongoing updates are supported by third-party
-              advertising (such as Google AdSense). Advertising partners have zero influence over
-              our mathematical formulas, density defaults, or educational guides.
+              Hosting, domain maintenance, and ongoing updates may be supported by third-party
+              advertising (such as Google AdSense). Any advertising partners have zero influence
+              over our mathematical formulas, density defaults, or educational guides.
             </p>
           </section>
 

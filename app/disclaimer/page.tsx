@@ -214,10 +214,10 @@ export default function DisclaimerPage() {
               6. Advertising &amp; Editorial Independence
             </h2>
             <p>
-              BitumenCalcPro is supported by third-party advertising networks, primarily Google
-              AdSense. Advertisements are clearly separated from editorial content and calculator
-              outputs. Showing an ad does not constitute an endorsement, and ad partners have no
-              influence over our formulas or guides.
+              BitumenCalcPro may be supported by third-party advertising networks, such as Google
+              AdSense. Any advertisements displayed are clearly separated from editorial content and
+              calculator outputs. Showing an ad does not constitute an endorsement, and advertising
+              partners have no influence over our formulas or guides.
             </p>
           </section>
 

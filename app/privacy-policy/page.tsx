@@ -139,7 +139,7 @@ export default function PrivacyPolicyPage() {
                 To understand which calculators and guides are most useful so we can improve site
                 layout and accuracy.
               </li>
-              <li>To display advertisements that keep our tools free to use.</li>
+              <li>To support potential advertising that helps keep our tools free to use.</li>
             </ul>
           </section>
 
@@ -198,14 +198,15 @@ export default function PrivacyPolicyPage() {
               4. Advertising &amp; Google AdSense
             </h2>
             <p className="mb-3">
-              BitumenCalcPro displays third-party advertisements, including{" "}
-              <strong className="text-slate-900">Google AdSense</strong>, to fund hosting and
+              BitumenCalcPro may display third-party advertisements, such as{" "}
+              <strong className="text-slate-900">Google AdSense</strong>, to help fund hosting and
               ongoing maintenance without subscriptions or paywalls.
             </p>
             <ul className="list-disc pl-6 space-y-2.5">
               <li>
-                Third-party vendors, including Google, use cookies to serve ads based on a
-                user&apos;s prior visits to this website or other websites on the internet.
+                When advertising is active, third-party vendors, including Google, may use cookies
+                to serve ads based on a user&apos;s prior visits to this website or other websites
+                on the internet.
               </li>
               <li>
                 Google&apos;s use of advertising cookies enables it and its partners to serve ads to

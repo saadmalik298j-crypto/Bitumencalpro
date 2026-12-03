@@ -69,8 +69,8 @@ export default function CookiePolicyPage() {
               Cookie Policy
             </h1>
             <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-4">
-              How BitumenCalcPro and our analytics and advertising partners use cookies and similar
-              technologies, plus how you can control them.
+              How BitumenCalcPro and our analytics or potential advertising partners may use cookies
+              and similar technologies, plus how you can control them.
             </p>
 
             <p className="text-sm text-slate-500">
@@ -122,8 +122,8 @@ export default function CookiePolicyPage() {
                 interaction issues on desktop and mobile browsers.
               </li>
               <li>
-                <strong className="text-slate-900">Advertising:</strong> Allow third-party ad
-                partners (such as Google AdSense) to serve and limit repeated ads.
+                <strong className="text-slate-900">Advertising (When Enabled):</strong> May allow
+                third-party ad partners (such as Google AdSense) to serve and limit repeated ads.
               </li>
             </ul>
           </section>
@@ -165,9 +165,10 @@ export default function CookiePolicyPage() {
                   </tr>
                   <tr>
                     <td className="py-3.5 px-4 font-medium text-slate-900">Advertising</td>
-                    <td className="py-3.5 px-4">Google AdSense</td>
+                    <td className="py-3.5 px-4">Google AdSense (if enabled)</td>
                     <td className="py-3.5 px-4">
-                      Serves relevant advertisements and prevents repetitive ad impressions.
+                      May be used to serve relevant advertisements and limit repetitive ad
+                      impressions.
                     </td>
                   </tr>
                 </tbody>
