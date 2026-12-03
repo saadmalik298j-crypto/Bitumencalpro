@@ -105,6 +105,50 @@ export default function ContactUsPage() {
               </p>
             </div>
 
+            {/* Quick info */}
+            <dl className="grid gap-4 sm:grid-cols-3 text-sm">
+              <div className="rounded-xl border border-slate-200 p-4">
+                <dt className="font-semibold text-slate-900">Response time</dt>
+                <dd className="mt-1 text-slate-600">Within 1 to 2 business days</dd>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-4">
+                <dt className="font-semibold text-slate-900">Based in</dt>
+                <dd className="mt-1 text-slate-600">Islamabad, Pakistan</dd>
+              </div>
+              <div className="rounded-xl border border-slate-200 p-4">
+                <dt className="font-semibold text-slate-900">Best for</dt>
+                <dd className="mt-1 text-slate-600">Questions, bugs, feedback</dd>
+              </div>
+            </dl>
+
+            {/* Trust and accuracy */}
+            <section aria-labelledby="trust-heading" className="space-y-2">
+              <h2 id="trust-heading" className="text-lg font-bold text-slate-900">
+                Who you are writing to
+              </h2>
+              <p className="text-sm sm:text-[15px] text-slate-600 leading-7">
+                BitumenCalcPro is run by an independent team that builds and maintains every
+                calculator on this site. Messages go straight to the people who maintain the
+                tools, not to an outsourced help desk.
+              </p>
+              <p className="text-sm sm:text-[15px] text-slate-600 leading-7">
+                Accuracy matters to us. When you report a formula or result issue, we recheck the
+                calculation and correct the tool or page if needed. Please include the calculator
+                name, your inputs and units so we can reproduce it quickly.
+              </p>
+              <p className="text-xs text-slate-500 leading-6">
+                Our calculators give estimates for planning and learning. Confirm critical values
+                against your project specifications and a qualified engineer. See our{" "}
+                <Link
+                  href="/privacy-policy"
+                  className="text-teal-700 underline underline-offset-2 hover:text-teal-800"
+                >
+                  Privacy Policy
+                </Link>{" "}
+                for how we handle your message.
+              </p>
+            </section>
+
             <div className="border-t border-slate-200" />
 
             <ContactForm />
