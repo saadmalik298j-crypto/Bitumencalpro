@@ -232,22 +232,21 @@ export default function TermsPage() {
               10. Contact Information
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-700">
-              <strong>BitumenCalcPro</strong> &middot; Nabeel Awan &middot; Islamabad, Pakistan
-              <br />
-              Email:{" "}
-              <a
+              If You want to contact us ,you can contact us via  <a
                 href="mailto:contact@bitumencalcpro.com"
                 className="text-teal-700 hover:text-teal-800 underline underline-offset-2 font-medium"
               >
                 contact@bitumencalcpro.com
-              </a>{" "}
-              &middot;{" "}
-              <Link
+              </a>{" "} or via our <Link
                 href="/contact-us"
                 className="text-teal-700 hover:text-teal-800 underline underline-offset-2 font-medium"
               >
-                Contact Form
+                Contact page
               </Link>
+              
+          
+    
+            
             </p>
           </section>
         </article>
