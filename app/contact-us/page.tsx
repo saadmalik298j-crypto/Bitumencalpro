@@ -1,6 +1,5 @@
 // app/contact-us/page.tsx
 import type { Metadata } from "next";
-import Link from "next/link";
 import Script from "next/script";
 import ContactForm from "../components/ContactForm";
 
@@ -23,6 +22,18 @@ export const metadata: Metadata = {
     description:
       "Get in touch with BitumenCalcPro. We typically reply within 1 to 2 business days.",
   },
+};
+
+const iconProps = {
+  xmlns: "http://www.w3.org/2000/svg",
+  viewBox: "0 0 24 24",
+  fill: "none",
+  stroke: "currentColor",
+  strokeWidth: 2,
+  strokeLinecap: "round" as const,
+  strokeLinejoin: "round" as const,
+  className: "h-5 w-5",
+  "aria-hidden": true,
 };
 
 export default function ContactUsPage() {
@@ -60,100 +71,82 @@ export default function ContactUsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}
       />
 
-      <div className="bg-slate-50 text-slate-700 min-h-screen py-10 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <article className="max-w-4xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+      <div className="min-h-screen bg-gradient-to-b from-teal-50/70 via-white to-slate-50 py-10 sm:py-16 px-4 sm:px-6 lg:px-8 text-slate-700">
+        <div className="max-w-2xl mx-auto">
           {/* Header */}
-          <header className="border-t-4 border-teal-600 px-6 sm:px-10 pt-8 sm:pt-10 pb-6">
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
+          <header className="text-center mb-8 sm:mb-10">
+            <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
               Contact Us
             </h1>
-            <p className="text-slate-600 text-base sm:text-lg leading-relaxed max-w-prose">
+            <p className="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl mx-auto">
               Have a question about our bitumen or asphalt calculators, spotted a formula issue, or
               want to suggest a new tool? Reach out anytime.
             </p>
           </header>
 
-          <div className="px-6 sm:px-10 pb-8 sm:pb-10 space-y-8">
-            {/* Direct Contact Summary */}
-            <div className="flex items-center gap-4 bg-teal-50 border border-teal-200 rounded-xl p-4 sm:p-5">
-              <span
-                aria-hidden="true"
-                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-teal-600 text-white"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="h-5 w-5"
-                >
-                  <rect x="3" y="5" width="18" height="14" rx="2" />
-                  <path d="m3 7 9 6 9-6" />
+          {/* Quick info */}
+          <dl className="grid gap-3 sm:grid-cols-3 mb-6 text-sm">
+            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200/80 p-4 shadow-sm">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
+                <svg {...iconProps}>
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
                 </svg>
               </span>
-              <p className="min-w-0 text-sm sm:text-[15px] leading-6">
-                <strong className="block text-slate-900">Direct Email</strong>
-                <a
-                  href="mailto:contact@bitumencalcpro.com"
-                  className="text-teal-700 hover:text-teal-800 underline underline-offset-2 font-medium break-all rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2"
-                >
-                  contact@bitumencalcpro.com
-                </a>
-              </p>
-            </div>
-
-            {/* Quick info */}
-            <dl className="grid gap-4 sm:grid-cols-3 text-sm">
-              <div className="rounded-xl border border-slate-200 p-4">
+              <div>
                 <dt className="font-semibold text-slate-900">Response time</dt>
-                <dd className="mt-1 text-slate-600">Within 1 to 2 business days</dd>
+                <dd className="text-slate-600">1 to 2 business days</dd>
               </div>
-              <div className="rounded-xl border border-slate-200 p-4">
+            </div>
+            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200/80 p-4 shadow-sm">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
+                <svg {...iconProps}>
+                  <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </span>
+              <div>
                 <dt className="font-semibold text-slate-900">Based in</dt>
-                <dd className="mt-1 text-slate-600">Islamabad, Pakistan</dd>
+                <dd className="text-slate-600">Islamabad, Pakistan</dd>
               </div>
-              <div className="rounded-xl border border-slate-200 p-4">
+            </div>
+            <div className="flex items-start gap-3 rounded-2xl bg-white border border-slate-200/80 p-4 shadow-sm">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
+                <svg {...iconProps}>
+                  <path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12Z" />
+                </svg>
+              </span>
+              <div>
                 <dt className="font-semibold text-slate-900">Best for</dt>
-                <dd className="mt-1 text-slate-600">Questions, bugs, feedback</dd>
+                <dd className="text-slate-600">Questions, bugs, feedback</dd>
               </div>
-            </dl>
+            </div>
+          </dl>
 
-            {/* Trust and accuracy */}
-            <section aria-labelledby="trust-heading" className="space-y-2">
-              <h2 id="trust-heading" className="text-lg font-bold text-slate-900">
-                Who you are writing to
-              </h2>
-              <p className="text-sm sm:text-[15px] text-slate-600 leading-7">
-                BitumenCalcPro is run by an independent team that builds and maintains every
-                calculator on this site. Messages go straight to the people who maintain the
-                tools, not to an outsourced help desk.
-              </p>
-              <p className="text-sm sm:text-[15px] text-slate-600 leading-7">
-                Accuracy matters to us. When you report a formula or result issue, we recheck the
-                calculation and correct the tool or page if needed. Please include the calculator
-                name, your inputs and units so we can reproduce it quickly.
-              </p>
-              <p className="text-xs text-slate-500 leading-6">
-                Our calculators give estimates for planning and learning. Confirm critical values
-                against your project specifications and a qualified engineer. See our{" "}
-                <Link
-                  href="/privacy-policy"
-                  className="text-teal-700 underline underline-offset-2 hover:text-teal-800"
-                >
-                  Privacy Policy
-                </Link>{" "}
-                for how we handle your message.
-              </p>
-            </section>
+          {/* Direct email */}
+          <a
+            href="mailto:contact@bitumencalcpro.com"
+            className="group flex items-center gap-4 rounded-2xl bg-teal-700 hover:bg-teal-800 transition-colors p-4 sm:p-5 mb-6 shadow-md shadow-teal-900/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2"
+          >
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15 text-white">
+              <svg {...iconProps}>
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+            </span>
+            <span className="min-w-0 text-sm sm:text-[15px] leading-6 text-teal-50">
+              <strong className="block text-white font-semibold">Direct Email</strong>
+              <span className="break-all font-medium underline underline-offset-2 decoration-teal-200/60 group-hover:decoration-white">
+                contact@bitumencalcpro.com
+              </span>
+            </span>
+          </a>
 
-            <div className="border-t border-slate-200" />
-
+          {/* Form */}
+          <div className="rounded-3xl bg-white border border-slate-200/80 shadow-lg shadow-slate-900/5 p-6 sm:p-10">
             <ContactForm />
           </div>
-        </article>
+        </div>
       </div>
     </>
   );
