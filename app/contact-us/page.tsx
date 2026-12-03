@@ -63,10 +63,7 @@ export default function ContactUsPage() {
       <div className="bg-white text-slate-700 min-h-screen py-10 sm:py-14 px-4 sm:px-6 lg:px-8">
         <article className="max-w-4xl mx-auto bg-white border border-slate-200/90 rounded-2xl shadow-sm p-6 sm:p-10 lg:p-12 space-y-8 text-[15px] sm:text-base leading-7">
           {/* Unified Document Header */}
-          
-            <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200/80 mb-3">
-              Support &amp; Inquiries
-            </div>
+         
 
             <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
               Contact Us
@@ -76,21 +73,7 @@ export default function ContactUsPage() {
               want to suggest a new tool? Reach out anytime.
             </p>
 
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-500">
-              <span>
-                <strong className="text-slate-700 font-semibold">Maintainer:</strong> Nabeel Awan
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Location:</strong> Islamabad,
-                Pakistan
-              </span>
-              <span className="hidden sm:inline text-slate-300">&bull;</span>
-              <span>
-                <strong className="text-slate-700 font-semibold">Response Time:</strong> 1–2
-                business days
-              </span>
-            </div>
+        
           {/* Direct Contact Summary */}
           <div className="bg-teal-50/50 border border-teal-200/70 rounded-xl p-5 text-sm sm:text-[15px] text-slate-700 space-y-1.5">
             <p>
@@ -102,11 +85,7 @@ export default function ContactUsPage() {
                 contact@bitumencalcpro.com
               </a>
             </p>
-            <p>
-              <strong className="text-slate-900">Support Hours:</strong> Monday to Friday (replies
-              typically within 1–2 business days). For bug reports, sharing the calculator name and
-              the numbers you entered helps us check faster.
-            </p>
+        
           </div>
 
           <ContactForm />
