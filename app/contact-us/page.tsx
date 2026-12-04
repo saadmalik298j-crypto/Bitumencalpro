@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import ContactForm from "../components/ContactForm";
-
+import { useState } from "react";
 export const metadata: Metadata = {
   title: "Contact Us | BitumenCalcPro",
   description:
@@ -23,6 +23,24 @@ export const metadata: Metadata = {
       "Get in touch with BitumenCalcPro. We typically reply within 1 to 2 business days.",
   },
 };
+const faqs = [
+  {
+    q: "How accurate are BitumenCalcPro's results?",
+    a: "Our calculators use standard industry formulas and typical density values per asphalt mix type. Results are estimates for planning and budgeting — always verify final numbers with your mix design or a qualified engineer before ordering materials.",
+  },
+  {
+    q: "Is BitumenCalcPro free to use?",
+    a: "Yes, completely free. No registration, no subscription, and no hidden fees.",
+  },
+  {
+    q: "Can I use results in project reports?",
+    a: "You can use our estimates as a starting point for planning and budgeting. For formal engineering reports, confirm all values against your approved project specifications.",
+  },
+  {
+    q: "Do you support imperial units (feet, inches)?",
+    a: "Yes. You can enter dimensions in metres, centimetres, millimetres, feet, inches, or yards, and mix density in kg/m³, lb/yd³, or lb/ft³. Results can be viewed in metric or imperial units.",
+  },
+];
 
 const iconProps = {
   xmlns: "http://www.w3.org/2000/svg",
@@ -37,6 +55,8 @@ const iconProps = {
 };
 
 export default function ContactUsPage() {
+   const [openFaq, setOpenFaq] = useState<number | null>(null);
+
   const contactPageSchema = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
@@ -148,6 +168,35 @@ export default function ContactUsPage() {
           </a>
 
         </div>
+          {/* Common Questions Section */}
+      <section className="pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4">Common Questions</h2>
+        <div className="divide-y divide-slate-200 border border-slate-200 rounded-xl overflow-hidden">
+          {faqs.map((faq, idx) => (
+            <div key={idx}>
+              <button
+                id={`faq-${idx}`}
+                type="button"
+                aria-expanded={openFaq === idx}
+                onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
+                className="w-full flex items-center justify-between px-4 sm:px-5 py-3.5 text-left hover:bg-slate-50 transition-colors"
+              >
+                <span className="font-semibold text-slate-900 text-sm sm:text-[15px] pr-4">
+                  {faq.q}
+                </span>
+                <span className="text-teal-700 text-lg font-bold shrink-0">
+                  {openFaq === idx ? "−" : "+"}
+                </span>
+              </button>
+              {openFaq === idx && (
+                <div className="px-4 sm:px-5 pb-4 text-slate-700 text-sm leading-relaxed bg-slate-50/50">
+                  {faq.a}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      </section>
       </div>
     </>
   );
