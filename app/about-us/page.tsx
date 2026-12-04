@@ -177,13 +177,9 @@ export default function AboutUsPage() {
               </div>
               <div className="text-center sm:text-left">
                 <h3 className="text-lg font-bold text-slate-900">Nabeel Awan</h3>
-                <p className="text-sm text-teal-700 font-medium mb-2">
-                  Founder &amp; Developer &middot; Islamabad, Pakistan
-                </p>
+      
                 <p className="text-sm sm:text-[15px] text-slate-700 leading-relaxed mb-3">
-                  Nabeel Awan develops and maintains BitumenCalcPro&apos;s calculators, unit
-                  converters, and educational reference guides, checking calculation models against
-                  published highway engineering handbooks and contractor feedback.
+                Nabeel Awan is based in Islamabad, Pakistan. He develops and maintains BitumenCalcPro’s calculators, unit converters, and educational guides. He reviews calculation methods using published highway engineering references and feedback from contractors.
                 </p>
                 <p className="text-sm text-slate-600">
                   Follow:{" "}
