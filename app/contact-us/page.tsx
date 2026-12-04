@@ -1,4 +1,5 @@
 // app/contact-us/page.tsx
+'use client';
 import type { Metadata } from "next";
 import Script from "next/script";
 import ContactForm from "../components/ContactForm";
