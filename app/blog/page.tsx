@@ -6,7 +6,7 @@ import Script from "next/script";
 import { BookOpen, Clock, ChevronRight, ArrowRight, Rss, Calendar } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Bitumen Knowledge Hub — Expert Guides & Tutorials | BitumenCalcPro",
+  title: "BitumenCalcPro Blog — Expert Guides | BitumenCalcPro",
   description:
     "Expert articles on bitumen, asphalt mix design, road construction, waterproofing, and pavement engineering. Learn what engineers need to know — in plain language.",
   keywords: [
