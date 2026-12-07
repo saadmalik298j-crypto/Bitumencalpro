@@ -77,6 +77,11 @@ export const metadata: Metadata = {
     creator: "BitumenCalcPro",
     images: ["/bitumen-calculator-og-image.png"],
   },
+  verification: {
+    other: {
+      "google-adsense-account": "ca-pub-5097220703233422",
+    },
+  },
 };
 
 export default function RootLayout({
@@ -89,6 +94,13 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${inter.className} bg-slate-900`}
     >
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5097220703233422"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="min-h-screen bg-slate-900 text-slate-100 flex flex-col selection:bg-teal-500/30">
 
         {/* Google Analytics 4 */}
